@@ -1,0 +1,75 @@
+
+               QUICK REFERENCE CARD                           
+
+
+ WHERE TO ADD FILES
+
+
+Business Entity?          features/<feature>/domain/entities/
+Data Model?               features/<feature>/data/models/
+Repository Interface?     features/<feature>/domain/repositories/
+Repository Impl?          features/<feature>/data/repositories/
+Use Case (Logic)?         features/<feature>/domain/usecases/
+Screen?                   features/<feature>/presentation/screens/
+Widget (feature)?         features/<feature>/presentation/widgets/
+Widget (global)?          shared/widgets/
+Provider?                 features/<feature>/presentation/providers/
+Service?                  shared/services/
+Constant?                 core/constants/
+Theme/Color?              core/theme/
+Utility Function?         core/utils/
+Config?                   core/config/
+
+ QUICK COMMANDS
+
+
+Install deps:     flutter pub get
+Run app:          flutter run
+Build:            flutter build apk / flutter build ios
+Test:             flutter test
+Clean:            flutter clean
+Format:           dart format .
+Analyze:          flutter analyze
+Firebase setup:   flutterfire configure
+
+ IMPLEMENTATION ORDER
+
+
+1. Domain Layer (Core logic - no dependencies)
+    Create entities
+    Define repository interfaces
+    Write use cases
+
+2. Data Layer (External dependencies)
+    Create data models
+    Implement repositories
+    Add data sources (API, Firebase, etc.)
+
+3. Presentation Layer (UI)
+    Create providers
+    Build screens
+    Design widgets
+
+4. Shared Resources
+    Implement services
+    Create reusable widgets
+
+ MUST-READ FILES
+
+
+FOLDER_GUIDE.md     Read this FIRST before adding any files!
+README.md           Project overview
+SETUP_GUIDE.md      Detailed setup steps
+
+ KEY PRINCIPLES
+
+
+ One file = One class
+ Domain layer has NO external dependencies
+ Data layer depends on domain
+ Presentation layer depends on domain only
+ Features should be independent
+ Use dependency injection
+ Follow SOLID principles
+
+ SAVE THIS FILE: Keep for quick reference during development!
